@@ -540,7 +540,7 @@
   .causes-legend li span:nth-child(2) { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
   .causes-legend b { color: var(--ink); font-weight: 700; font-variant-numeric: tabular-nums; }
 
-  button:focus-visible, input:focus-visible { outline: 2px solid var(--amber); outline-offset: 2px; }
+  button:focus-visible, input:focus-visible, .side:focus-visible { outline: 2px solid var(--amber); outline-offset: 2px; }
 
   .toast {
     position: absolute;
@@ -651,7 +651,7 @@
         <a class="osm-credit" id="osm-credit" href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener" hidden>Calles © OpenStreetMap</a>
       </div>
 
-      <div class="side train-only">
+      <div class="side train-only" tabindex="0" role="region" aria-label="Panel de entrenamiento">
         <section class="sign" aria-label="Estadísticas del entrenamiento">
           <div class="sign-head">
             <span class="k">Generación</span>

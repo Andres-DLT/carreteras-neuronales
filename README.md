@@ -223,3 +223,7 @@ navegador (`localStorage`).
 Radu Mariescu-Istodor tiene dos cursos gratuitos en JavaScript puro sobre ideas parecidas:
 un [coche autónomo con red neuronal](https://github.com/gniziemazity/Self-driving-car) y un
 [editor de mundo virtual](https://github.com/gniziemazity/virtual-world).
+
+## Licencia
+
+MIT © 2026 Andres De La Torre F. Consulta [LICENSE](LICENSE). Los recursos de terceros (three.js, las fuentes Overpass y los datos de OpenStreetMap) conservan sus licencias, indicadas arriba.
