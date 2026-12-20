@@ -11,6 +11,16 @@ carga la primera vez que se pide.
 
 **▶ Juega aquí: https://andres-dlt.github.io/carreteras-neuronales/**
 
+## Prueba guiada
+
+Dibuja un tramo recto y una curva cerrada. Deja pasar varias generaciones y observa dónde chocan los vehículos. Cambia el trazado para distinguir el progreso en una pista de la capacidad de adaptarse a otra. Es una simulación con sensores virtuales. Consulta el [motor](js/) y sus [pruebas](test/).
+
+```mermaid
+flowchart LR
+  A["Sensores"] --> B["Red neuronal"] --> C["Dirección y aceleración"] --> D["Recorrido"] --> E["Selección y mutación"]
+  E --> B
+```
+
 ## Cómo abrirlo
 
 Los scripts son clásicos (no módulos), así que basta con abrir `index.html` en el
