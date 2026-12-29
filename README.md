@@ -1,5 +1,7 @@
 # Carreteras Neuronales
 
+[Panel del portafolio](https://andres-dlt.github.io/?lang=es) · [Ver ficha de carreteras-neuronales](https://andres-dlt.github.io/?lang=es&q=carreteras-neuronales)
+
 Un mundo virtual en JavaScript donde dibujas carreteras y una población de coches
 autónomos aprende a conducir por ellas mediante una red neuronal y un algoritmo
 genético. La ciudad tiene tráfico, semáforos, peatones, edificios y árboles, y se
@@ -10,6 +12,10 @@ la vista 3D usa [three.js](https://threejs.org), que va incluido en `vendor/` y 
 carga la primera vez que se pide.
 
 **▶ Juega aquí: https://andres-dlt.github.io/carreteras-neuronales/**
+
+## Guía del código
+
+Sigue un paso de la simulación en [`js/sim.js`](js/sim.js), las decisiones de conducción en [`js/network.js`](js/network.js) y el movimiento en [`js/car.js`](js/car.js). Para comparar dos controladores, conserva el mismo circuito.
 
 ## Prueba guiada
 
