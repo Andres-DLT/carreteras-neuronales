@@ -1,6 +1,6 @@
 # Carreteras Neuronales
 
-**[Dibujar una pista](https://andres-dlt.github.io/carreteras-neuronales/)** · [Ficha en el portafolio](https://andres-dlt.github.io/?lang=es&q=carreteras-neuronales)
+**[Dibujar una pista](https://andres-dlt.github.io/carreteras-neuronales/)** · [Ficha en el portafolio](https://andres-dlt.github.io/?lang=es&q=carreteras-neuronales) · [English guide](README.en.md)
 
 Traza una curva y observa varias generaciones sin cambiar la pista. Cada coche usa las lecturas de sus sensores para decidir cómo conducir. Al seleccionar y modificar las redes que más avanzan, el simulador encuentra estrategias sin necesitar una ruta dibujada a mano.
 
